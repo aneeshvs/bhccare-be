@@ -24,3 +24,8 @@ Homestead.yaml
 npm-debug.log
 Thumbs.db
 yarn-error.log
+
+# Any env file with real values (.env1 held database credentials and is still tracked:
+# remove it from Git with "git rm --cached .env1" in the migration pull request).
+.env*
+!.env.example
